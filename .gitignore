@@ -1,0 +1,16 @@
+﻿.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+auth.json
+config.yaml
+*.log
+*.tmp
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+sys_report.txt
+sys_metrics.csv
